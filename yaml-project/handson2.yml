@@ -1,0 +1,19 @@
+# No.1: dictionary - 1value v1
+apple: 1
+{ apple: 1 }
+
+# No.2: dictionary - 1values v2
+apple:
+  1
+
+# No.3: dictionary - long line
+apple:
+  1
+  2
+  3
+
+# No.4
+apple:
+  small: 1
+  medium: 2
+  large: 3
