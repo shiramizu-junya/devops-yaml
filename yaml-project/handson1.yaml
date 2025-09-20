@@ -1,0 +1,44 @@
+# No.1: listの中にスカラーが入っているパターン（ブロックスタイル）
+- apple
+- orange
+- banana
+
+[apple, orange, banana] # No.1と同じ意味（フロースタイル）
+
+# No.2: listの中に長いスカラーが入っているパターン
+- apple
+  orange
+  banana
+
+- apple orange banana
+
+#  No.3: list - 1アイテム（scalar - long line v2）
+- apple
+  - orange
+  - banana
+
+- apple - orange - banana
+
+[apple - orange - banana]
+
+# No.4: listの中にlistが入っているパターン
+-
+  - apple
+  - orange
+  - banana
+
+[[apple, orange, banana]]
+
+# No.5: listの中に複数のlistがあるパターン
+-
+  - apple
+  - orange
+  - banana
+-
+  - carrot
+  - spinach
+  - cabbage
+
+# No.6: 大文字・小文字違い
+- Apple
+- apple
