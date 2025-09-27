@@ -1,0 +1,11 @@
+---
+# コメント
+description: |
+  This is a sample YAML file for a project configuration.
+  It includes various settings and parameters for the project.
+
+---
+project:
+  name: Sample Project
+  version: 1.0.0
+  description: A sample project configuration in YAML format.

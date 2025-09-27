@@ -1,0 +1,14 @@
+# 文字列
+apple: red
+banana: yellow
+grape: purple
+
+# 文字列（ダブルクォート）
+apple: "red"
+banana: "yellow"
+grape: "purple"
+
+# 文字列（シングルクォート）
+apple: 'red'
+banana: 'yellow'
+grape: 'purple'
