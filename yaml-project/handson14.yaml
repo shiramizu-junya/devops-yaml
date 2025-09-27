@@ -1,0 +1,14 @@
+fruits:
+  - apple
+  - banana
+  - cherry
+
+fruits: !!seq
+  - apple
+  - banana
+  - cherry
+
+apple: !!seq
+  - small: 1
+  - medium: 2
+  - large: 3

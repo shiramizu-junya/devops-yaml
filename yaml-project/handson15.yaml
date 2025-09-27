@@ -1,0 +1,9 @@
+apple:
+  small: 1
+  medium: 2
+  large: 3
+
+apple: !!map
+  small: 1
+  medium: 2
+  large: 3

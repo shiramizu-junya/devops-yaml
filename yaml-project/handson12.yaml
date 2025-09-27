@@ -1,0 +1,3 @@
+boolValue: False # false, FALSE, False, no, No, NO, off, Off, OFF も同じ
+
+boolValue2: true # true, TRUE, True, yes, Yes, YES, on, On, ON も同じ

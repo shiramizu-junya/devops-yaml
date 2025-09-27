@@ -1,0 +1,17 @@
+# int型
+apple: 100
+orange: 80
+banana: 150
+
+# float型
+apple: 1.11
+orange: 0.8
+banana: 1.5
+
+# intで扱える数値
+zero: !!int 0
+positiveNum: !!int +25
+negativeNum: !!int -25
+binaryNum: !!int 0b1010 # 2進数
+octalNum: !!int 0o12   # 8進数
+hexNum: !!int 0xA     # 16進数

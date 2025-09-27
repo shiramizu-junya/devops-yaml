@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Setup nginx server on myserver list (host group)",
+    "hosts": [
+      "devservers"
+    ],
+    "become": true,
+    "tasks": [
+      {
+        "name": "Install the latest version of nginx",
+        "command": "amazon-linux-extras install nginx1 -y"
+      },
+      {
+        "name": "Start nginx service",
+        "service": {
+          "name": "nginx",
+          "state": "started"
+        }
+      },
+      {
+        "name": "Enable nginx service",
+        "service": {
+          "name": "nginx",
+          "enabled": "yes"
+        }
+      },
+      {
+        "name": "Get nginx Installed version",
+        "command": "nginx -v"
+      },
+      {
+        "name": "Get status of nginx service",
+        "command": "systemctl status nginx"
+      },
+      {
+        "name": "Ansible copy file to remote server",
+        "copy": {
+          "content": "<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n</head>\n<body>\n<h1>このページはcopyモジュールのcontentパラメータを使用してコピーしたページです！</h1>\n</body>\n</html>\n",
+          "dest": "/usr/share/nginx/html/index.html"
+        }
+      }
+    ]
+  }
+]

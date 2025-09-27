@@ -1,0 +1,10 @@
+standard time zone: 2001-12-15T02:59:43Z
+
+# local time zone（標準時からの差分）
+local time zone: 2001-12-15T02:59:43+08:00
+
+# no time zone（タイムゾーン情報なしの場合、Z = 世界標準時で扱われる）
+no time zone: 2001-12-15T02:59:43
+
+# date only
+date only: 2001-12-15 # 2001-12-15T00:00:00Z と同じ

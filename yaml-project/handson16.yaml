@@ -1,0 +1,19 @@
+preference: &preference
+  like: apple
+  unlike: banana
+
+person1:
+  id: 1
+  name: Alice
+  <<: *preference
+
+person2:
+  id: 2
+  name: Bob
+  <<: *preference
+
+person3:
+  id: 3
+  name: Charlie
+  <<: *preference
+  like: orange
